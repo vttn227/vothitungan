@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Võ Thị Tú Ngân | Portfolio</title>
+<title>Tên Của Bạn | Portfolio</title>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
   :root { --bg:#f3f6fb; --ink:#14213d; --muted:#4d5a73; --accent:#2447d8; --line:#c9d3e6; color-scheme: light; }
@@ -24,49 +24,117 @@
   article { padding: 16px 0; }
   article p { color: var(--muted); }
   footer { padding: 32px 0; color: var(--muted); border-top: 1px solid var(--line); }
+  .photo { display: grid; place-items: center; position: relative; aspect-ratio: 16/9; border: 1px dashed var(--line); border-radius: 12px; overflow: hidden; color: var(--muted); margin-bottom: 14px; }
+  .photo img { position: absolute; width: 100%; height: 100%; object-fit: cover; }
+  .hero { display: flex; flex-wrap: wrap-reverse; align-items: center; gap: 32px; }
+  .hero > div:first-child { flex: 1 1 360px; }
+  .hero .photo { width: 220px; aspect-ratio: 1; border-radius: 50%; }
+  article { padding: 24px 0; }
+  ul { padding-left: 20px; }
+  .tab[hidden] { display: none; }
+  nav a[aria-current] { font-weight: 800; text-decoration-thickness: 3px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 12px; }
+  .card { color: var(--ink); text-decoration: none; }
+  .card:hover strong { color: var(--accent); text-decoration: underline; }
+  h3 { margin-top: 20px; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <nav>
+    <a href="#trang-chu">Trang chủ</a>
     <a href="#gioi-thieu">Về tôi</a>
     <a href="#du-an">Dự án</a>
     <a href="#lien-he">Liên hệ</a>
   </nav>
 
-  <header>
-    <h1>Xin chào, mình là [Ngân]</h1>
-    <p>[Nghề nghiệp] tại [Thành phố]. Mình thích biến ý tưởng thành sản phẩm rõ ràng và dễ dùng.</p>
+  <div class="tab" id="trang-chu">
+  <header class="hero">
+    <div>
+      <h1>Xin chào, mình là [Tên]</h1>
+      <p>[Nghề nghiệp] tại [Thành phố]. Mình thích biến ý tưởng thành sản phẩm rõ ràng và dễ dùng.</p>
+    </div>
+    <div class="photo">Ảnh: anh.jpg<img src="anh.jpg" alt="" onerror="this.remove()"></div>
   </header>
+  <section>
+    <h2>Dự án tiêu biểu</h2>
+    <div class="cards">
+      <a class="card" href="#duan1"><div class="photo">Ảnh: duan1.jpg<img src="duan1.jpg" alt="" onerror="this.remove()"></div><strong>Tên dự án 1</strong><br>Một câu tóm tắt dự án.</a>
+      <a class="card" href="#duan2"><div class="photo">Ảnh: duan2.jpg<img src="duan2.jpg" alt="" onerror="this.remove()"></div><strong>Tên dự án 2</strong><br>Một câu tóm tắt dự án.</a>
+      <a class="card" href="#duan3"><div class="photo">Ảnh: duan3.jpg<img src="duan3.jpg" alt="" onerror="this.remove()"></div><strong>Tên dự án 3</strong><br>Một câu tóm tắt dự án.</a>
+    </div>
+  </section>
+  </div>
 
-  <section id="gioi-thieu">
+  <section class="tab" id="gioi-thieu">
     <h2>Về tôi</h2>
-    <p>Viết 2 đến 3 câu về kinh nghiệm và điều bạn đang quan tâm.</p>
-    <p><strong>Kỹ năng:</strong> Kỹ năng 1, kỹ năng 2, kỹ năng 3</p>
+    <p>Mình đang học hoặc làm trong lĩnh vực [lĩnh vực]. Mình quan tâm đến [điều bạn thích] và muốn phát triển theo hướng [mục tiêu].</p>
+    <h3>Kỹ năng</h3>
+    <ul><li>Kỹ năng 1: mức độ và ví dụ</li><li>Kỹ năng 2: mức độ và ví dụ</li><li>Kỹ năng 3: mức độ và ví dụ</li></ul>
+    <h3>Học tập và kinh nghiệm</h3>
+    <ul><li>[Năm]: Trường hoặc công ty, việc bạn làm</li><li>[Năm]: Trường hoặc công ty, việc bạn làm</li></ul>
   </section>
 
-  <section id="du-an">
+  <section class="tab" id="du-an">
     <h2>Dự án</h2>
-    <article>
-      <h3>Tên dự án 1</h3>
-      <p>Dự án làm gì, bạn phụ trách phần nào và kết quả ra sao.</p>
-    </article>
-    <article>
-      <h3>Tên dự án 2</h3>
-      <p>Mô tả ngắn về dự án.</p>
-    </article>
-    <article>
-      <h3>Tên dự án 3</h3>
-      <p>Mô tả ngắn về dự án.</p>
-    </article>
+    <div class="cards">
+      <a class="card" href="#duan1"><div class="photo">Ảnh: duan1.jpg<img src="duan1.jpg" alt="" onerror="this.remove()"></div><strong>Tên dự án 1</strong><br>Một câu tóm tắt dự án.</a>
+      <a class="card" href="#duan2"><div class="photo">Ảnh: duan2.jpg<img src="duan2.jpg" alt="" onerror="this.remove()"></div><strong>Tên dự án 2</strong><br>Một câu tóm tắt dự án.</a>
+      <a class="card" href="#duan3"><div class="photo">Ảnh: duan3.jpg<img src="duan3.jpg" alt="" onerror="this.remove()"></div><strong>Tên dự án 3</strong><br>Một câu tóm tắt dự án.</a>
+    </div>
   </section>
 
-  <section id="lien-he">
+  <section class="tab" id="duan1">
+    <p><a href="#du-an">Quay lại danh sách dự án</a></p>
+    <h2>Tên dự án 1</h2>
+    <div class="photo">Ảnh: duan1.jpg<img src="duan1.jpg" alt="" onerror="this.remove()"></div>
+    <h3>Bối cảnh</h3><p>Dự án làm cho ai, vào lúc nào và giải quyết vấn đề gì.</p>
+    <h3>Vai trò của mình</h3><p>Phần việc bạn phụ trách và công cụ đã dùng.</p>
+    <h3>Quá trình thực hiện</h3><ul><li>Bước 1: tìm hiểu yêu cầu</li><li>Bước 2: lên ý tưởng</li><li>Bước 3: thực hiện và chỉnh sửa</li></ul>
+    <div class="photo">Ảnh: duan1-2.jpg<img src="duan1-2.jpg" alt="" onerror="this.remove()"></div>
+    <h3>Kết quả</h3><p>Điều đạt được và bài học rút ra.</p>
+  </section>
+
+  <section class="tab" id="duan2">
+    <p><a href="#du-an">Quay lại danh sách dự án</a></p>
+    <h2>Tên dự án 2</h2>
+    <div class="photo">Ảnh: duan2.jpg<img src="duan2.jpg" alt="" onerror="this.remove()"></div>
+    <h3>Bối cảnh</h3><p>Dự án làm cho ai, vào lúc nào và giải quyết vấn đề gì.</p>
+    <h3>Vai trò của mình</h3><p>Phần việc bạn phụ trách và công cụ đã dùng.</p>
+    <h3>Quá trình thực hiện</h3><ul><li>Bước 1: tìm hiểu yêu cầu</li><li>Bước 2: lên ý tưởng</li><li>Bước 3: thực hiện và chỉnh sửa</li></ul>
+    <div class="photo">Ảnh: duan2-2.jpg<img src="duan2-2.jpg" alt="" onerror="this.remove()"></div>
+    <h3>Kết quả</h3><p>Điều đạt được và bài học rút ra.</p>
+  </section>
+
+  <section class="tab" id="duan3">
+    <p><a href="#du-an">Quay lại danh sách dự án</a></p>
+    <h2>Tên dự án 3</h2>
+    <div class="photo">Ảnh: duan3.jpg<img src="duan3.jpg" alt="" onerror="this.remove()"></div>
+    <h3>Bối cảnh</h3><p>Dự án làm cho ai, vào lúc nào và giải quyết vấn đề gì.</p>
+    <h3>Vai trò của mình</h3><p>Phần việc bạn phụ trách và công cụ đã dùng.</p>
+    <h3>Quá trình thực hiện</h3><ul><li>Bước 1: tìm hiểu yêu cầu</li><li>Bước 2: lên ý tưởng</li><li>Bước 3: thực hiện và chỉnh sửa</li></ul>
+    <div class="photo">Ảnh: duan3-2.jpg<img src="duan3-2.jpg" alt="" onerror="this.remove()"></div>
+    <h3>Kết quả</h3><p>Điều đạt được và bài học rút ra.</p>
+  </section>
+
+  <section class="tab" id="lien-he">
     <h2>Liên hệ</h2>
     <p>Email: <a href="mailto:ban@example.com">ban@example.com</a></p>
   </section>
 
   <footer>© 2027 [Tên]</footer>
 </div>
+<script>
+  function showTab() {
+    const tabs = [...document.querySelectorAll('.tab')];
+    const current = tabs.find(t => '#' + t.id === location.hash) || tabs[0];
+    tabs.forEach(t => t.hidden = t !== current);
+    document.querySelectorAll('nav a').forEach(a =>
+      a.hash === '#' + (/^duan/.test(current.id) ? 'du-an' : current.id) ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', showTab);
+  showTab();
+</script>
 </body>
 </html>
