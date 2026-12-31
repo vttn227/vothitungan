@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tên Của Bạn | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#f3f6fb; --ink:#14213d; --muted:#4d5a73; --accent:#2447d8; --line:#c9d3e6; color-scheme: light; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#111a2e; --ink:#eef2fb; --muted:#aab6d0; --accent:#8fa6ff; --line:#2d3a59; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--ink); font: 16px/1.65 "Be Vietnam Pro", system-ui, sans-serif; }
+  .wrap { max-width: 860px; margin: auto; padding: 0 20px; }
+  nav { display: flex; flex-wrap: wrap; gap: 20px; padding-top: 24px; }
+  a { color: var(--accent); }
+  header { padding: 80px 0 64px; }
+  h1 { font-size: clamp(2.4rem, 8vw, 4.5rem); line-height: 1.15; font-weight: 800; }
+  header p { max-width: 34em; margin-top: 16px; color: var(--muted); font-size: 1.1rem; }
+  section { padding: 40px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 1.6rem; margin-bottom: 20px; }
+  article { padding: 16px 0; }
+  article p { color: var(--muted); }
+  footer { padding: 32px 0; color: var(--muted); border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a href="#gioi-thieu">Về tôi</a>
+    <a href="#du-an">Dự án</a>
+    <a href="#lien-he">Liên hệ</a>
+  </nav>
+
+  <header>
+    <h1>Xin chào, mình là [Tên]</h1>
+    <p>[Nghề nghiệp] tại [Thành phố]. Mình thích biến ý tưởng thành sản phẩm rõ ràng và dễ dùng.</p>
+  </header>
+
+  <section id="gioi-thieu">
+    <h2>Về tôi</h2>
+    <p>Viết 2 đến 3 câu về kinh nghiệm và điều bạn đang quan tâm.</p>
+    <p><strong>Kỹ năng:</strong> Kỹ năng 1, kỹ năng 2, kỹ năng 3</p>
+  </section>
+
+  <section id="du-an">
+    <h2>Dự án</h2>
+    <article>
+      <h3>Tên dự án 1</h3>
+      <p>Dự án làm gì, bạn phụ trách phần nào và kết quả ra sao.</p>
+    </article>
+    <article>
+      <h3>Tên dự án 2</h3>
+      <p>Mô tả ngắn về dự án.</p>
+    </article>
+    <article>
+      <h3>Tên dự án 3</h3>
+      <p>Mô tả ngắn về dự án.</p>
+    </article>
+  </section>
+
+  <section id="lien-he">
+    <h2>Liên hệ</h2>
+    <p>Email: <a href="mailto:ban@example.com">ban@example.com</a></p>
+  </section>
+
+  <footer>© 2027 [Tên]</footer>
+</div>
+</body>
+</html>
